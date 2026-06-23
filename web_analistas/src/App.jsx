@@ -4,6 +4,10 @@ import { LogIn, LayoutDashboard, Users, FileText, Activity, AlertCircle, BarChar
 import { supabase } from './supabaseClient';
 import './index.css';
 
+
+
+
+
 // ──────────────────────────────────────
 // Custom Hook: Scroll Reveal Observer
 // ──────────────────────────────────────
@@ -106,10 +110,8 @@ function LoginPage() {
       <div className="glass-panel login-card">
         <div className="login-form-side">
           <div style={{ marginBottom: '36px' }}>
-            <h1 className="gradient-text" style={{ fontSize: '2.4rem', marginBottom: '8px', lineHeight: 1.2 }}>
-              Banco Andino
-            </h1>
-            <p style={{ color: 'var(--secondary-ink)', fontSize: '0.95rem' }}>
+            <img src="/logo_header.svg" alt="Logo" style={{ height: '64px', width: 'auto' }} />
+            <p style={{ color: 'var(--secondary-ink)', fontSize: '0.95rem', marginTop: '12px' }}>
               Portal de Analistas y Fuerza de Ventas
             </p>
           </div>
@@ -225,8 +227,8 @@ function DashboardLayout({ children, onLogout }) {
 
       <aside className="sidebar">
         <div style={{ marginBottom: '44px', marginTop: '12px' }}>
-          <h2 className="gradient-text" style={{ fontSize: '1.65rem' }}>Banco Andino</h2>
-          <p style={{ fontSize: '0.72rem', color: 'var(--secondary-ink)', marginTop: '4px', letterSpacing: '0.1em', textTransform: 'uppercase' }}>Core Bancario</p>
+          <img src="/logo_header.svg" alt="Logo" style={{ height: '40px', width: 'auto' }} />
+          <p style={{ fontSize: '0.72rem', color: 'var(--secondary-ink)', marginTop: '8px', letterSpacing: '0.1em', textTransform: 'uppercase' }}>Sistema Core</p>
         </div>
 
         <nav style={{ display: 'flex', flexDirection: 'column', gap: '4px', flex: 1 }}>

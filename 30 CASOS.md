@@ -1,7 +1,7 @@
 # 30 Casos para practicar Crédito Empresarial (flujo de originación móvil)
 
 ## Ecosistema y alcance
-Cada caso representa una operación de crédito empresarial (Microempresa) que recorre el flujo completo del ecosistema Banco Andino, de extremo a extremo:
+Cada caso representa una operación de crédito empresarial (Microempresa) que recorre el flujo completo del ecosistema Caja Arequipa, de extremo a extremo:
 
 1.  **App Clientes (Flutter):** (la solicitud)
 2.  **Core / API REST (FastAPI 8003):** (sync_outbox)
